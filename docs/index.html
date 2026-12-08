@@ -32,7 +32,8 @@
   .marca .pts{width:9px;height:9px;background:var(--gold);
                border-radius:50%;box-shadow:0 0 12px var(--gold)}
   .hero{padding:88px 0 64px;border-bottom:1px solid var(--line)}
-  .hero-logo{max-width:320px;width:100%;height:auto;margin-bottom:30px;display:block}
+  .hero-logo{max-width:300px;max-height:230px;width:auto;height:auto;
+              margin-bottom:30px;display:block;object-fit:contain}
   .eyebrow{color:var(--gold);font-size:.74rem;font-weight:700;
             letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
   h1{
@@ -80,6 +81,12 @@
   footer{padding:38px 0 54px;color:var(--gray);font-size:.8rem}
   footer strong{color:var(--gold)}
   .aviso{margin-top:14px;font-size:.76rem;color:#6b6b6b}
+  /* a logo ja diz o nome: o h1 continua no HTML (SEO e leitor de tela),
+     mas nao se repete na tela */
+  .so-leitor{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
 </style>
 </head>
 <body>
@@ -93,7 +100,7 @@
       <img class="hero-logo" src="logo.png" alt="Ex-Libris Est">
       <div class="eyebrow">Biblioteca e acervo</div>
       <div class="selo">Em construção</div>
-      <h1>Ex-Libris Est</h1>
+      <h1 class="so-leitor">Ex-Libris Est</h1>
       <p class="lead">Biblioteca de livros e periódicos para compra, leitura e assinatura, com cursos on-line de obras literárias.</p>
       <div class="acoes"><a class="btn-ouro" href="https://github.com/arvigne-a1elos/Ex-Libris-Est">Ver o repositório</a></div>
     </div>
