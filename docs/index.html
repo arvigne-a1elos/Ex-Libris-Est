@@ -25,11 +25,14 @@
     position:sticky; top:0; background:rgba(10,10,10,.92);
     backdrop-filter:blur(10px); z-index:10;
   }
-  .marca{display:flex;align-items:center;gap:12px;font-weight:800;
+  .marca{display:flex;align-items:center;gap:14px;font-weight:800;
           letter-spacing:.14em;font-size:.82rem;color:var(--gold)}
+  .marca img{height:46px;width:auto;display:block}
+  .marca .assinatura{display:flex;align-items:center;gap:9px}
   .marca .pts{width:9px;height:9px;background:var(--gold);
                border-radius:50%;box-shadow:0 0 12px var(--gold)}
   .hero{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+  .hero-logo{max-width:320px;width:100%;height:auto;margin-bottom:30px;display:block}
   .eyebrow{color:var(--gold);font-size:.74rem;font-weight:700;
             letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
   h1{
@@ -81,12 +84,13 @@
 </head>
 <body>
 <header><div class="wrap"><div class="marca">
-  <span class="pts"></span> A1ELOS
+  <img src="logo.png" alt="Ex-Libris Est"><span class="assinatura"><span class="pts"></span> A1ELOS</span>
 </div></div></header>
 
 <main>
   <div class="wrap">
     <div class="hero">
+      <img class="hero-logo" src="logo.png" alt="Ex-Libris Est">
       <div class="eyebrow">Biblioteca e acervo</div>
       <div class="selo">Em construção</div>
       <h1>Ex-Libris Est</h1>
