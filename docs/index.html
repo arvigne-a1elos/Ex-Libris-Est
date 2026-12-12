@@ -87,6 +87,14 @@
     position:absolute;width:1px;height:1px;padding:0;margin:-1px;
     overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
   }
+  /* Contador publico de visitas (rodape). Bloco so aparece quando a rota
+     /api/visitas/publico diz que ha piso suficiente; antes disso fica oculto. */
+  #visitasRodape .visitas-rodape-txt {
+    margin: 10px 0 0; font-size: .78rem; color: #8a8272;
+    letter-spacing: .01em; line-height: 1.5;
+  }
+  #visitasRodape circle { transition: r .3s ease; }
+  @media (max-width: 560px) { #visitasRodape .visitas-rodape-txt { font-size: .72rem; } }
 </style>
 </head>
 <body>
@@ -147,6 +155,8 @@
 </main>
 
 <footer><div class="wrap">
+  <div id="visitasRodape" style="display:none;margin:0 auto 26px;max-width:660px"></div>
+
   <strong>A1ELOS</strong> · Ex-Libris Est · 2026
   <div class="aviso">Página de apresentação. Projeto em construção.</div>
 </div></footer>
@@ -159,5 +169,7 @@
 <script src="https://arvigne-a1elos.github.io/VIS/vis-leve.js" defer></script>
 
 <script src="https://global-numerology.onrender.com/api/visitas.js" data-site="Ex-Libris-Est" defer></script>
+<script src="https://global-numerology.onrender.com/static/visitas-rodape.js?v=1a842930"
+        data-destino="https://global-numerology.onrender.com" defer></script>
 </body>
 </html>
